@@ -9,3 +9,5 @@ alias lla='eza --color=always --color-scale=all --color-scale-mode=gradient --ic
 
 alias opus='claude --model opus --effort medium'
 alias sonnet='claude --model sonnet --effort medium'
+
+alias sandbox='sbx exec -it -w "$PWD" jophj bash'
